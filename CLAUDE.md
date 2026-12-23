@@ -31,10 +31,10 @@ To preview it, open the file in a browser.
 - After editing, check that tags are closed, links work and no `TODO` is left before publishing.
 - When a rule or fact in this file stops being true, update it in the same change.
 
-## Later, not now
+## Plan
 
-- Papers: copies of her MTech social media posts, with links to the source papers.
-- 3D elements and advanced graphics.
+`PLAN.md` holds the versions, what is left to do and what is still undecided.
+Read it before starting a new version. Do not build ahead of it, and tick items off as they are finished.
 
 An earlier React, Vite and Three.js starter is saved at the git tag `3d-starter`.
 Its `src/components/3D/DataCube.tsx` is a volume renderer that imports a shader, a store
