@@ -1,7 +1,7 @@
 # m.ichae.la
 
 Michaela's personal website. The domain read without its dots is her name.
-It is a portfolio of things she has made or worked on.
+It will become a portfolio of things she has made or worked on. For now it is a short introduction and links.
 
 ## Current state: version 1
 
@@ -12,6 +12,7 @@ To preview it, open the file in a browser.
 
 - Raw HTML only. No CSS, no `style` attributes, no JavaScript, no frameworks, no packages.
 - The look is web brutalism: the browser's own defaults are the design. The more raw, the better.
+- No `<hr>`. They looked too heavy.
 - Choose elements for their meaning, never for how they look.
 - If a request seems to need CSS, JavaScript or a dependency, ask first.
 
@@ -20,7 +21,7 @@ To preview it, open the file in a browser.
 - Write in the first person, in short plain sentences, with British spelling.
 - Do not invent facts, dates, handles or links. If something is missing, ask.
 - The site is public. Do not add personal or work details Michaela has not asked to publish.
-- Each entry under "Things" is one `<details>` block: the name in `<summary>`, a sentence or two, then a link if there is one.
+- There is no projects section yet. Don't add one until Michaela has chosen what to share.
 
 ## Working here
 
